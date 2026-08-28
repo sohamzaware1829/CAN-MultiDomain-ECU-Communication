@@ -369,9 +369,14 @@ This project provided hands-on experience with the type of problems that occur w
 - Building a distributed embedded system where each node has an independent responsibility.
 
 ---
+---
 
 ## Author
 
 **Soham Zaware**
 
 Embedded Systems · Firmware · Automotive Communication · CAN · STM32 · TI MCUs
+
+📧 **Email:** sohamzaware18@gmail.com  
+📱 **Phone:** +91 9881678259  
+🔗 **LinkedIn:** [Soham Zaware](https://www.linkedin.com/in/soham-zaware-5983922b4/)
