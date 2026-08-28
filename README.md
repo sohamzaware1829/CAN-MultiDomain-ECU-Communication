@@ -72,6 +72,25 @@ the protocol spec up.
   unterminated stub node)
 - Independent USB power per board, single shared ground plane
 
+## CAN Message Definition
+
+The three nodes use a simple application-level CAN protocol with
+standard 11-bit identifiers.
+
+| CAN ID | Direction | Payload | Length | Purpose |
+|---:|---|---|---:|---|
+| `0x001` | MSPM0 → TM4C / STM32 | Accel X, Y, Z | 6 bytes | Motion / bump detection |
+| `0x002` | MSPM0 → TM4C / STM32 | ADC potentiometer value | 2 bytes | Steering input |
+
+### Payload Format
+
+**CAN ID `0x001` — Accelerometer**
+
+```text
+Byte 0-1 → X-axis acceleration
+Byte 2-3 → Y-axis acceleration
+Byte 4-5 → Z-axis acceleration
+
 ## Key engineering challenges solved
 
 This project involved real hardware/firmware debugging across three
@@ -161,9 +180,9 @@ embedded systems debugging.
 
 
 ```
-├── MSPM0G3507_CAN_TX/       # Transmitter: I2C + ADC + CAN TX
-├── TM4C123GXL_CAN_RX/       # Receiver: CAN RX + PWM + GPIO
-├── STM32H7A3ZI-Q_CAN_RX/    # Receiver: FDCAN RX + UART telemetry
+├── TI MSPM0G3507_CAN_TX/       # Transmitter: I2C + ADC + CAN TX
+├── TI TM4C123GXL_CAN_RX/       # Receiver: CAN RX + PWM + GPIO
+├── STM32 H7A3ZI-Q_CAN_RX/      # Receiver: FDCAN RX + UART telemetry
 └── README.md
 ```
 
