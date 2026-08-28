@@ -42,6 +42,21 @@ The physical prototype consists of the TI MSPM0G3507 transmitter node, TM4C123GX
 
 ---
 
+---
+
+## Working Demonstration
+
+### Video 1 — MSPM0G3507 Sensor Acquisition & CAN Transmission
+[▶️ Watch Demo](https://youtu.be/-bRpi0EqIXU)
+
+### Video 2 — TM4C123GXL CAN Reception & Actuator Control
+[▶️ Watch Demo](https://youtu.be/HbWKUPlR3VI)
+
+### Video 3 — STM32H7A3ZI-Q FDCAN Reception & UART Telemetry
+[▶️ Watch Demo](https://youtu.be/XLwTDrN9wk4)
+
+---
+
 ## What each node does
 
 | Node | Role | Vendor / Board | Toolchain |
