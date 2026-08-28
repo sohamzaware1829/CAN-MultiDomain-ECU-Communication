@@ -72,6 +72,7 @@ the protocol spec up.
   unterminated stub node)
 - Independent USB power per board, single shared ground plane
 
+```markdown
 ## CAN Message Definition
 
 The three nodes use a simple application-level CAN protocol with
